@@ -18,7 +18,7 @@ var strat3arr = [];
 var arrcomb1 = 0;
 var arrcomb2 = [0,0];
 var arrcomb3 = 0;
-const graalNumbers = [114113, 82203, 71059, 76513, 102728, 18592, 57183, 61063];
+const graalNumbers = [114113, 82203, 71059, 76512, 102728, 18592, 57183, 61063];
 const noGraalNumbers = [99228, 71481, 61790, 66532, 89329, 16167, 49725, 53099];
 
 function updateTable(numbers) {
@@ -28,7 +28,7 @@ function updateTable(numbers) {
 }
 
 function setGraalMultipliers() {
-    document.getElementById("mults").value = "114113, 82203, 71059, 76513, 102728, 18592, 57183, 61063";
+    document.getElementById("mults").value = "114113, 82203, 71059, 76512, 102728, 18592, 57183, 61063";
 	updateTable(graalNumbers);
     clear_strats();
 }
